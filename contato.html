@@ -37,13 +37,13 @@
             </div>
             <div>
                 <h2 class="titulo">Sobre Você</h2>
-            <form onsubmit="Post(this); return false">
+            <form onsubmit="Post(this); return false;">
                 <input type="text" name="nome" id="nomeid" placeholder="NOME*" class="fordform" required>
-                <input type="text" name="email" id="emailid" placeholder="E-MAIL*" class="fordform" required>
-                <input type="text" name="telefone" id="telefoneid" placeholder="TELEFONE*" class="fordform" required>
+                    <input type="text" name="email" placeholder="E-MAIL*" class="fordform" required>
+                    <input type="text" name="telefone" placeholder="TELEFONE*" class="fordform" required>
                 
                 <select name="tipo" class="fordform" required>
-                    <option selected>TIPO DE CONTATO</option>
+                    <option selected>TIPO DE CONTATO:</option>
                     <option>Elogio</option>
                     <option>Reclamação</option>
                     <option>Solicitação</option>
@@ -58,12 +58,12 @@
 
                 <div class="checkbox-group">
                 <input type="checkbox" id="termosCheckbox" onchange="validarEnvio()">  
-                <label for="termosCheckbox">Sim. Li e concordo com os <a href="https://www.ford.com.br/politica-de-privacidade/">Termos e condições</a>.</label>  
+                <label for="termosCheckbox">Sim. Li e concordo com os <a href="https://www.ford.com.br/politica-de-privacidade/">Termos e Condições</a>.</label>  
                 </div>
 
                 <div class="checkbox-group">
-                    <input type="checkbox" id="newletterCheckbox">
-                    <label for="newletterCheckbox">Sim, também quero receber descontos e novidades.</label>
+                    <input type="checkbox" id="newsletterCheckbox">
+                    <label for="newsletterCheckbox">Sim, também quero receber descontos e novidades.</label>
                 </div>
             <button type="submit" id="enviarBtn">Enviar</button>
             </form>
